@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CPSP Larkana — 20-MCQ Test (IT & Research Basics)</title>
+<style>
+:root{--bg:#f4f7fb;--card:#ffffff;--accent:#0b63d8;--muted:#6b7280}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; background:var(--bg); margin:0;padding:24px;color:#0f172a}
+.container{max-width:920px;margin:0 auto}
+.card{background:var(--card);border-radius:12px;box-shadow:0 6px 24px rgba(12,20,40,0.08);padding:22px}
+h1{margin:0 0 8px;font-size:20px}
+p.lead{margin:0 0 18px;color:var(--muted)}
+label.field{display:block;margin-bottom:10px}
+input[type=text]{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+.small{font-size:13px;color:var(--muted)}
+.btn{display:inline-block;padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,99,216,0.12)}
+.question-box{margin-top:18px;padding:18px;border-radius:10px;border:1px solid #eef2ff;background:#fbfdff}
+.qtext{font-weight:600}
+.choices{margin-top:12px}
+.choice{display:block;padding:8px 10px;border-radius:8px;border:1px solid transparent;margin-bottom:8px}
+.choice input{margin-right:10px}
+.progress{height:8px;background:#e6eefc;border-radius:999px;overflow:hidden;margin-top:12px}
+.progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#4f7ff8);width:0%}
+.footer{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.hidden{display:none}
+.meta{font-size:13px;color:var(--muted)}
+.download-link{margin-left:10px}
+@media (max-width:640px){.footer{flex-direction:column;gap:8px;align-items:stretch}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="card">
+<h1>CPSP Larkana — 20-MCQ Test</h1>
+<p class="lead">Section: Basic IT & Computer, Internet & Browsers, SPSS & Research Basics. <strong>Please enter your details and click <em>Start Test</em>. Questions will be shuffled for each student. You cannot return to previous questions. At the end, download the results (Excel/CSV).</strong></p>
+
+
+<div id="studentForm">
+<label class="field">Full Name
+<input id="studentName" type="text" placeholder="e.g. Dr. Ahmed" required>
+</label>
+<label class="field">Speciality
+<input id="studentSpec" type="text" placeholder="e.g. Medicine" required>
+</label>
+<label class="field">ID
+<input id="studentID" type="text" placeholder="e.g. 4320541" required>
+</label>
+<div style="display:flex;gap:10px;align-items:center;">
+<button id="startBtn" class="btn">Start Test</button>
+<button id="demoBtn" class="btn ghost" type="button">Preview Demo</button>
+<div class="meta">Allowed: <strong>30 students simultaneously</strong> (client-side page — host on a local or shared server)</div>
+</div>
+</div>
+
+
+<div id="testArea" class="hidden">
+<div style="display:flex;justify-content:space-between;align-items:center">
